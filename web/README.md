@@ -55,3 +55,13 @@ After running the original pipeline, from Zenith/web run
     npm.cmd test
 
 The exporter checks the official top 20 against submission/R1_predictions.csv and copies that CSV byte for byte. It exports the top 60 candidates per store and morning, the chain's official rows, master data and evaluation results. History files contain only candidate pairs and round chart observations to five decimal places. Review and commit the updated snapshot before redeploying.
+
+## Verify a release and publish updates
+
+Run npm.cmd run build and npm.cmd test before pushing. Commit the changed files under web, push the branch to the private repository and verify its preview before promoting to production. If Git integration is disabled, run npx.cmd vercel from the linked web folder for a preview and npx.cmd vercel --prod after verification. Keep the project root consistent with the initial deployment.
+
+For an accessible preview or production URL, run the following from web, substituting the real HTTPS address.
+
+    node smoke.mjs https://your-deployment.vercel.app
+
+The test compares the deployed CSV byte for byte, checks the replay and chart in Chrome and requires an unauthorized API response without credentials. It writes no manager data. A protected preview must first be accessible to the test browser.
