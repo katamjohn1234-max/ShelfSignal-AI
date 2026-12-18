@@ -3,3 +3,5 @@
 !.env.example
 .vercel/
 *.tsbuildinfo
+.neon
+node_modules/
