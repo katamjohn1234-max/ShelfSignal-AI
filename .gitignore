@@ -10,3 +10,16 @@ __pycache__/
 .ruff_cache/
 *.parquet
 *.joblib
+
+*.zip
+*.pem
+*.key
+*.pfx
+*.db
+*.db-*
+.env.*
+!.env.example
+credentials*.json
+.vercel/
+.next/
+.cache/

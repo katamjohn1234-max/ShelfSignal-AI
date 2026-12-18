@@ -1,0 +1,33 @@
+{
+  "name": "shelfsignal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "migrate": "node --env-file-if-exists=.env.local migrate.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "latest",
+    "next": "16",
+    "postgres": "3",
+    "react": "19",
+    "react-dom": "19",
+    "zod": "4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "latest",
+    "@electric-sql/pglite-socket": "^0.3.4",
+    "@tailwindcss/postcss": "4",
+    "@types/node": "24",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "playwright-core": "^1.66.1",
+    "prettier": "3",
+    "tailwindcss": "4",
+    "typescript": "5"
+  },
+  "type": "module"
+}

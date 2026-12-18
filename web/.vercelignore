@@ -1,0 +1,10 @@
+.env*
+.next
+node_modules
+*.sqlite*
+*.db
+*.zip
+*.pem
+*.key
+credentials*.json
+*.tsbuildinfo
