@@ -1,0 +1,12 @@
+data/
+models/
+.env
+.venv/
+node_modules/
+artifacts/
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.parquet
+*.joblib
